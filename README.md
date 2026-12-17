@@ -4,6 +4,10 @@ A movie-related web application built with JavaScript, Node.js and Express.js as
 
 The project focuses on back-end development, server-side application structure, database integration and dynamic page rendering.
 
+## 📸 Project Screenshot
+
+<img width="1877" height="833" alt="image" src="https://github.com/user-attachments/assets/0279f33b-3f9c-49a0-8d5f-31d6df01f6c7" />
+
 ## 🛠️ Technologies
 
 - **JavaScript**
@@ -13,6 +17,17 @@ The project focuses on back-end development, server-side application structure, 
 - **Handlebars** – Server-side templating
 - **dotenv** – Environment variable management
 - **Nodemon** – Development server monitoring
+
+## ✨ Features
+
+- **Movie Catalog** – Browse movies.
+- **Movie Search** – Find movies using search filters.
+- **Create Movies** – Authenticated users can add new movies.
+- **Movie Details** – View detailed information about each movie, including its cast.
+- **Edit Movies** – Update existing movie information.
+- **Delete Movies** – Movie owners can delete their own movies.
+- **Cast Management** – Attach cast members to movies.
+- **Ownership Validation** – Prevent users from deleting movies they dont own.
 
 ## 🚀 Getting Started
 
